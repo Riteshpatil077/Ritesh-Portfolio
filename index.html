@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ritesh Patil – Full Stack Developer & UI/UX Designer</title>
+  <meta name="description"
+    content="Portfolio of Ritesh Patil, a Full Stack Developer specializing in React, Node.js, and cloud-native applications." />
+  <meta name="keywords" content="Full Stack Developer, React Developer, Node.js, UI/UX Designer, Portfolio" />
+  <!-- Open Graph -->
+  <meta property="og:title" content="Ritesh Patil – Full Stack Developer" />
+  <meta property="og:description" content="Crafting digital experiences that matter." />
+  <meta property="og:type" content="website" />
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet" />
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/devicon.min.css" />
+  <!-- AOS -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" />
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="stylesheet" href="assets/css/style2.css" />
+  <link rel="stylesheet" href="assets/css/style3.css" />
+  <link rel="icon"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>" />
+</head>
+
+<body>
+
+  <!-- ========== LOADING SCREEN ========== -->
+  <div id="loader" class="loader">
+    <div class="loader-inner">
+      <div class="loader-logo">RP</div>
+      <div class="loader-bar">
+        <div class="loader-progress"></div>
+      </div>
+      <div class="loader-text">Loading Portfolio...</div>
+    </div>
+  </div>
+
+  <!-- ========== CURSOR ========== -->
+  <div id="cursor" class="custom-cursor"></div>
+  <div id="cursor-follower" class="cursor-follower"></div>
+
+  <!-- ========== SCROLL PROGRESS ========== -->
+  <div id="scroll-progress" class="scroll-progress"></div>
+
+  <!-- ========== NAVIGATION ========== -->
+  <nav id="navbar" class="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo" id="nav-logo">
+        <span class="logo-text">RP</span>
+        <span class="logo-dot"></span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+        <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+        <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+        <li><a href="#experience" class="nav-link" data-section="experience">Experience</a></li>
+        <li><a href="#testimonials" class="nav-link" data-section="testimonials">Reviews</a></li>
+        <li><a href="#blog" class="nav-link" data-section="blog">Blog</a></li>
+        <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">
+          <i class="fas fa-moon" id="theme-icon"></i>
+        </button>
+        <a href="#contact" class="nav-cta">Hire Me</a>
+        <button id="hamburger" class="hamburger" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ========== HERO SECTION ========== -->
+  <section id="hero" class="hero-section">
+    <canvas id="particle-canvas"></canvas>
+    <div class="hero-grid-overlay"></div>
+    <div class="hero-container">
+      <div class="hero-content">
+        <div class="hero-greeting" id="hero-greeting">👋 Good Evening</div>
+        <h1 class="hero-name" id="hero-name">Ritesh Patil</h1>
+        <div class="hero-title-wrapper">
+          <span class="hero-title-prefix">I'm a </span>
+          <span id="typed-text" class="typed-text"></span>
+          <span class="typed-cursor">|</span>
+        </div>
+        <p class="hero-tagline" id="hero-tagline">Crafting digital experiences that matter.</p>
+        <div class="hero-cta-group">
+          <a href="#projects" class="btn btn-primary">
+            <span>View My Work</span>
+            <i class="fas fa-arrow-right"></i>
+          </a>
+          <a href="#" class="btn btn-outline" id="download-resume">
+            <i class="fas fa-download"></i>
+            <span>Download Resume</span>
+          </a>
+        </div>
+        <div class="hero-socials" id="hero-socials"></div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-photo-wrapper">
+          <div class="hero-photo-ring ring-1"></div>
+          <div class="hero-photo-ring ring-2"></div>
+          <div class="hero-photo-ring ring-3"></div>
+          <div class="hero-photo-container">
+            <img src="https://api.dicebear.com/8.x/personas/svg?seed=Ritesh&backgroundColor=6C63FF&scale=90"
+              alt="Ritesh Kumar" class="hero-photo" id="hero-photo" />
+          </div>
+          <div class="hero-badge badge-1"><i class="fas fa-code"></i> 5+ Years</div>
+          <div class="hero-badge badge-2"><i class="fas fa-star"></i> 80+ Projects</div>
+          <div class="hero-badge badge-3"><i class="fas fa-heart"></i> Open to Work</div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator">
+      <div class="scroll-mouse">
+        <div class="scroll-wheel"></div>
+      </div>
+      <span>Scroll Down</span>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT SECTION ========== -->
+  <section id="about" class="section about-section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">Who I Am</span>
+        <h2 class="section-title">About <span class="highlight">Me</span></h2>
+        <p class="section-subtitle">Passionate developer, lifelong learner, coffee enthusiast</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-visual" data-aos="fade-right" data-aos-delay="100">
+          <div class="about-photo-wrapper">
+            <div class="about-blob-shape"></div>
+            <img src="https://api.dicebear.com/8.x/personas/svg?seed=RiteshAbout&backgroundColor=6C63FF&scale=85"
+              alt="About Ritesh" class="about-photo" />
+            <div class="about-exp-badge">
+              <span class="exp-number">5+</span>
+              <span class="exp-label">Years of<br>Experience</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-content" data-aos="fade-left" data-aos-delay="200">
+          <h3 class="about-hello">Hello! I'm Ritesh 👋</h3>
+          <div id="about-bio" class="about-bio"></div>
+          <div class="about-stats" id="about-stats">
+            <div class="stat-item" data-target="5" data-suffix="+">
+              <div class="stat-number"><span class="counter">0</span>+</div>
+              <div class="stat-label">Years Experience</div>
+            </div>
+            <div class="stat-item" data-target="80" data-suffix="+">
+              <div class="stat-number"><span class="counter">0</span>+</div>
+              <div class="stat-label">Projects Done</div>
+            </div>
+            <div class="stat-item" data-target="40" data-suffix="+">
+              <div class="stat-number"><span class="counter">0</span>+</div>
+              <div class="stat-label">Happy Clients</div>
+            </div>
+            <div class="stat-item" data-target="12" data-suffix="">
+              <div class="stat-number"><span class="counter">0</span></div>
+              <div class="stat-label">Awards Won</div>
+            </div>
+          </div>
+          <div class="about-interests">
+            <span class="interest-tag">☕ Coffee Lover</span>
+            <span class="interest-tag">📚 Avid Reader</span>
+            <span class="interest-tag">🎮 Gamer</span>
+            <span class="interest-tag">✈️ Traveler</span>
+            <span class="interest-tag">🎵 Music</span>
+            <span class="interest-tag">🏋️ Fitness</span>
+          </div>
+          <div class="about-cta">
+            <a href="#" class="btn btn-primary" id="about-download-cv">
+              <i class="fas fa-download"></i> Download CV
+            </a>
+            <a href="#contact" class="btn btn-ghost">
+              <i class="fas fa-envelope"></i> Get In Touch
+            </a>
+          </div>
+          <blockquote class="about-quote" id="about-quote"></blockquote>
+        </div>
+      </div>
+
+      <!-- Career Timeline -->
+      <div class="timeline-section" data-aos="fade-up" data-aos-delay="100">
+        <h3 class="subsection-title">Career Journey</h3>
+        <div class="career-timeline" id="career-timeline"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SKILLS SECTION ========== -->
+  <section id="skills" class="section skills-section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">What I Know</span>
+        <h2 class="section-title">My <span class="highlight">Skills</span></h2>
+        <p class="section-subtitle">Technologies and tools I work with daily</p>
+      </div>
+
+      <!-- Category Tabs -->
+      <div class="skills-tabs" data-aos="fade-up" data-aos-delay="100" id="skills-tabs"></div>
+
+      <!-- Skills Grid -->
+      <div class="skills-content" id="skills-content"></div>
+
+      <!-- Certifications -->
+      <div class="certifications-section" data-aos="fade-up">
+        <h3 class="subsection-title">Certifications</h3>
+        <div class="certs-grid" id="certs-grid"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PROJECTS SECTION ========== -->
+  <section id="projects" class="section projects-section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">My Work</span>
+        <h2 class="section-title">Featured <span class="highlight">Projects</span></h2>
+        <p class="section-subtitle">A selection of my most impactful work</p>
+      </div>
+
+      <!-- Filters & Search -->
+      <div class="projects-controls" data-aos="fade-up" data-aos-delay="100">
+        <div class="project-search-wrapper">
+          <i class="fas fa-search"></i>
+          <input type="text" id="project-search" placeholder="Search projects..." class="project-search" />
+        </div>
+        <div class="project-filters" id="project-filters">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="web">Web</button>
+          <button class="filter-btn" data-filter="mobile">Mobile</button>
+          <button class="filter-btn" data-filter="ai">AI/ML</button>
+          <button class="filter-btn" data-filter="uiux">UI/UX</button>
+          <button class="filter-btn" data-filter="opensource">Open Source</button>
+        </div>
+      </div>
+
+      <!-- Projects Grid -->
+      <div class="projects-grid" id="projects-grid"></div>
+    </div>
+  </section>
+
+  <!-- Project Modal -->
+  <div id="project-modal" class="modal-overlay">
+    <div class="modal-container">
+      <button class="modal-close" id="modal-close"><i class="fas fa-times"></i></button>
+      <div class="modal-content" id="modal-content"></div>
+    </div>
+  </div>
+
+  <!-- ========== EXPERIENCE SECTION ========== -->
+  <section id="experience" class="section experience-section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">My Journey</span>
+        <h2 class="section-title">Work <span class="highlight">Experience</span></h2>
+        <p class="section-subtitle">Where I've worked and what I've accomplished</p>
+      </div>
+      <div class="experience-timeline" id="experience-timeline"></div>
+    </div>
+  </section>
+
+  <!-- ========== TESTIMONIALS SECTION ========== -->
+  <section id="testimonials" class="section testimonials-section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">Social Proof</span>
+        <h2 class="section-title">What People <span class="highlight">Say</span></h2>
+        <p class="section-subtitle">Feedback from clients and colleagues I've worked with</p>
+      </div>
+      <div class="testimonials-wrapper" data-aos="fade-up" data-aos-delay="100">
+        <div class="testimonials-track" id="testimonials-track"></div>
+        <div class="testimonials-controls">
+          <button class="testimonial-btn" id="testi-prev"><i class="fas fa-chevron-left"></i></button>
+          <div class="testimonials-dots" id="testimonials-dots"></div>
+          <button class="testimonial-btn" id="testi-next"><i class="fas fa-chevron-right"></i></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== BLOG SECTION ========== -->
+  <section id="blog" class="section blog-section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">I Write Too</span>
+        <h2 class="section-title">Latest <span class="highlight">Articles</span></h2>
+        <p class="section-subtitle">Thoughts, tutorials, and insights from my experience</p>
+      </div>
+      <div class="blog-controls" data-aos="fade-up" data-aos-delay="100">
+        <div class="blog-filters" id="blog-filters"></div>
+      </div>
+      <div class="blog-grid" id="blog-grid"></div>
+      <div class="blog-cta" data-aos="fade-up">
+        <a href="#" class="btn btn-outline">
+          <i class="fas fa-book-open"></i> View All Articles
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SERVICES SECTION ========== -->
+  <section id="services" class="section services-section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">What I Offer</span>
+        <h2 class="section-title">My <span class="highlight">Services</span></h2>
+        <p class="section-subtitle">End-to-end solutions tailored to your needs</p>
+      </div>
+      <div class="services-grid" id="services-grid"></div>
+    </div>
+  </section>
+
+  <!-- ========== ACHIEVEMENTS SECTION ========== -->
+  <section id="achievements" class="section achievements-section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">Milestones</span>
+        <h2 class="section-title">Achievements & <span class="highlight">Awards</span></h2>
+        <p class="section-subtitle">Recognition for the work I'm proud of</p>
+      </div>
+      <div class="achievements-grid" id="achievements-grid"></div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT SECTION ========== -->
+  <section id="contact" class="section contact-section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">Let's Talk</span>
+        <h2 class="section-title">Get In <span class="highlight">Touch</span></h2>
+        <p class="section-subtitle">Have a project in mind? Let's build something amazing together.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info" data-aos="fade-right" data-aos-delay="100">
+          <div class="contact-card">
+            <h3 class="contact-heading">Let's work together</h3>
+            <p class="contact-desc">I'm available for freelance projects and full-time roles. Whether you have a bold
+              idea or just want to connect — my inbox is open!</p>
+            <div class="contact-details" id="contact-details"></div>
+            <div class="availability-badge">
+              <span class="avail-dot"></span>
+              <span id="avail-text">Open to Opportunities</span>
+            </div>
+            <div class="contact-socials" id="contact-socials"></div>
+          </div>
+        </div>
+        <div class="contact-form-wrapper" data-aos="fade-left" data-aos-delay="200">
+          <form id="contact-form" class="contact-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="contact-name">Ritesh Patil</label>
+                <input type="text" id="contact-name" name="name" placeholder="John Doe" required />
+                <span class="form-error" id="name-error"></span>
+              </div>
+              <div class="form-group">
+                <label for="contact-email">patilritesh7172@gmail.com</label>
+                <input type="email" id="contact-email" name="email" placeholder="john@example.com" required />
+                <span class="form-error" id="email-error"></span>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="contact-subject">Subject</label>
+              <input type="text" id="contact-subject" name="subject" placeholder="Project Inquiry" required />
+              <span class="form-error" id="subject-error"></span>
+            </div>
+            <div class="form-group">
+              <label for="contact-message">Message</label>
+              <textarea id="contact-message" name="message" rows="5" placeholder="Tell me about your project..."
+                required></textarea>
+              <span class="form-error" id="message-error"></span>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full" id="submit-btn">
+              <span class="btn-text"><i class="fas fa-paper-plane"></i> Send Message</span>
+              <span class="btn-loading hidden"><i class="fas fa-spinner fa-spin"></i> Sending...</span>
+            </button>
+            <div id="form-success" class="form-success hidden">
+              <i class="fas fa-check-circle"></i>
+              <span>Message sent! I'll reply within 24 hours.</span>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="footer-wave">
+      <svg viewBox="0 0 1440 80" preserveAspectRatio="none">
+        <path d="M0,40 C360,80 1080,0 1440,40 L1440,80 L0,80 Z" fill="var(--dark)" />
+      </svg>
+    </div>
+    <div class="footer-body">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-col">
+            <div class="footer-logo">RK<span class="logo-dot"></span></div>
+            <p class="footer-about">Building digital experiences that make a difference. Open to exciting opportunities
+              worldwide.</p>
+            <div class="footer-socials" id="footer-socials"></div>
+          </div>
+          <div class="footer-col">
+            <h4 class="footer-heading">Quick Links</h4>
+            <ul class="footer-links">
+              <li><a href="#about">About</a></li>
+              <li><a href="#skills">Skills</a></li>
+              <li><a href="#projects">Projects</a></li>
+              <li><a href="#experience">Experience</a></li>
+              <li><a href="#blog">Blog</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4 class="footer-heading">Newsletter</h4>
+            <p class="footer-newsletter-desc">Get weekly articles on web dev, design, and career tips.</p>
+            <form class="newsletter-form" id="newsletter-form">
+              <input type="email" placeholder="your@email.com" class="newsletter-input" />
+              <button type="submit" class="newsletter-btn"><i class="fas fa-paper-plane"></i></button>
+            </form>
+            <div class="footer-meta">
+              <span>Last updated: May 2026</span>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p class="footer-copy">© 2026 Ritesh Kumar. Crafted with <span class="heart">❤️</span> and lots of ☕</p>
+          <div class="footer-legal">
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Use</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <button id="back-to-top" class="back-to-top" aria-label="Back to top">
+      <i class="fas fa-chevron-up"></i>
+    </button>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script src="assets/js/particles.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/app2.js"></script>
+  <script src="assets/js/app3.js"></script>
+</body>
+
+</html>
